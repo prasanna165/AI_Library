@@ -1,0 +1,3 @@
+NAME: Suresh Kumar | EMAIL: suresh@gmail.com | ROLE: admin
+NAME: Author One | EMAIL: author1@gmail.com | ROLE: author
+NAME: Reader One | EMAIL: reader1@gmail.com | ROLE: reader
